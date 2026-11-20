@@ -59,6 +59,15 @@ const steps = [
 export default function Home() {
   return (
     <div className="flex min-h-screen flex-col bg-white text-neutral-900">
+      <header className="bg-neutral-900 text-white">
+        <div className="mx-auto flex w-full max-w-6xl flex-wrap items-center justify-center gap-x-3 gap-y-1 px-6 py-2.5 text-center text-sm sm:px-10">
+          <span className="rounded-full bg-sky-500/20 px-2 py-0.5 text-xs font-medium text-sky-200">New</span>
+          <p className="text-neutral-200">Lithio is now open for trying changes and testing merges.</p>
+          <a href="#get-started" className="font-medium text-white underline underline-offset-4 transition hover:text-sky-200">
+            Get started
+          </a>
+        </div>
+      </header>
       <header className="sticky top-0 z-50 border-b border-neutral-100 bg-white/80 backdrop-blur-md">
         <nav className="mx-auto flex h-16 w-full max-w-6xl items-center justify-between px-6 sm:px-10">
           <a href="#top" className="flex items-center gap-2 text-base font-semibold tracking-tight">
