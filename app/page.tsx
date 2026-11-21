@@ -58,32 +58,32 @@ const steps = [
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen flex-col bg-white text-neutral-900">
-      <header className="bg-neutral-900 text-white">
+    <div className="flex min-h-screen flex-col bg-[#f7f5f0] text-stone-800">
+      <header className="bg-stone-800 text-stone-50">
         <div className="mx-auto flex w-full max-w-6xl flex-wrap items-center justify-center gap-x-3 gap-y-1 px-6 py-2.5 text-center text-sm sm:px-10">
-          <span className="rounded-full bg-sky-500/20 px-2 py-0.5 text-xs font-medium text-sky-200">New</span>
-          <p className="text-neutral-200">Lithio is now open for trying changes and testing merges.</p>
-          <a href="#get-started" className="font-medium text-white underline underline-offset-4 transition hover:text-sky-200">
+          <span className="rounded-full bg-stone-200 px-2 py-0.5 text-xs font-medium text-stone-700">New</span>
+          <p className="text-stone-200">Lithio is now open for trying changes and testing merges.</p>
+          <a href="#get-started" className="font-medium text-stone-50 underline underline-offset-4 transition hover:text-stone-300">
             Get started
           </a>
         </div>
       </header>
-      <header className="sticky top-0 z-50 border-b border-neutral-100 bg-white/80 backdrop-blur-md">
+      <header className="sticky top-0 z-50 border-b border-stone-200/70 bg-[#f7f5f0]/90 backdrop-blur-md">
         <nav className="mx-auto flex h-16 w-full max-w-6xl items-center justify-between px-6 sm:px-10">
-          <a href="#top" className="flex items-center gap-2 text-base font-semibold tracking-tight">
-            <span className="flex size-7 items-center justify-center rounded-lg bg-neutral-900 text-sm font-bold text-white">
+          <a href="#top" className="flex items-center gap-2 text-base font-medium tracking-tight">
+            <span className="flex size-7 items-center justify-center rounded-lg bg-stone-800 text-sm font-bold text-stone-50">
               L
             </span>
             Lithio
           </a>
-          <div className="hidden items-center gap-8 text-sm text-neutral-600 md:flex">
-            <a href="#features" className="transition hover:text-neutral-900">Features</a>
-            <a href="#how-it-works" className="transition hover:text-neutral-900">How it works</a>
-            <a href="#faq" className="transition hover:text-neutral-900">FAQ</a>
+          <div className="hidden items-center gap-8 text-sm text-stone-600 md:flex">
+            <a href="#features" className="transition hover:text-stone-800">Features</a>
+            <a href="#how-it-works" className="transition hover:text-stone-800">How it works</a>
+            <a href="#faq" className="transition hover:text-stone-800">FAQ</a>
           </div>
           <a
             href="#get-started"
-            className="rounded-full bg-neutral-900 px-4 py-2 text-sm font-medium text-white transition hover:bg-neutral-700"
+            className="rounded-full bg-stone-800 px-4 py-2 text-sm font-medium text-stone-50 transition hover:bg-stone-600"
           >
             Get started
           </a>
@@ -93,60 +93,56 @@ export default function Home() {
       <main id="top" className="flex-1">
         {/* Hero */}
         <section className="relative overflow-hidden">
-          <div
-            aria-hidden
-            className="pointer-events-none absolute inset-x-0 -top-40 -z-0 mx-auto h-96 max-w-3xl rounded-full bg-gradient-to-b from-sky-100/70 to-transparent blur-3xl"
-          />
           <div className="relative mx-auto flex w-full max-w-4xl flex-col items-center px-6 pt-24 pb-20 text-center sm:px-10 sm:pt-32">
-            <span className="mb-6 inline-flex items-center gap-2 rounded-full border border-neutral-200 bg-white px-3 py-1 text-xs font-medium text-neutral-600 shadow-sm">
-              <span className="size-1.5 rounded-full bg-emerald-500" />
+            <span className="mb-6 inline-flex items-center gap-2 rounded-full border border-stone-200 bg-white px-3 py-1 text-xs font-medium text-stone-600 shadow-sm">
+              <span className="size-1.5 rounded-full bg-stone-400" />
               Built for trying changes and testing merges
             </span>
-            <h1 className="text-5xl leading-[1.05] font-semibold tracking-tight text-balance sm:text-7xl">
+            <h1 className="text-5xl leading-[1.05] font-medium tracking-tight text-balance sm:text-7xl">
               Ship changes with
-              <span className="text-neutral-400"> confidence.</span>
+              <span className="text-stone-400"> confidence.</span>
             </h1>
-            <p className="mt-6 max-w-2xl text-lg leading-relaxed text-neutral-600 text-pretty sm:text-xl">
+            <p className="mt-6 max-w-2xl text-lg leading-relaxed text-stone-600 text-pretty sm:text-xl">
               Lithio is a small, friendly playground for trying changes, reviewing pull requests,
               and testing merges from start to finish.
             </p>
             <div id="get-started" className="mt-10 flex flex-col items-center gap-3 sm:flex-row">
               <a
                 href="#how-it-works"
-                className="rounded-full bg-neutral-900 px-6 py-3 text-sm font-medium text-white shadow-lg shadow-neutral-900/10 transition hover:bg-neutral-700"
+                className="rounded-full bg-stone-800 px-6 py-3 text-sm font-medium text-stone-50 shadow-sm shadow-stone-900/5 transition hover:bg-stone-600"
               >
                 See how it works
               </a>
               <a
                 href="#features"
-                className="rounded-full border border-neutral-200 px-6 py-3 text-sm font-medium text-neutral-800 transition hover:border-neutral-300 hover:bg-neutral-50"
+                className="rounded-full border border-stone-200 px-6 py-3 text-sm font-medium text-stone-800 transition hover:border-stone-300 hover:bg-[#efece5]"
               >
                 Explore features
               </a>
             </div>
 
             {/* Preview card */}
-            <div className="mt-16 w-full max-w-3xl rounded-2xl border border-neutral-200 bg-white p-2 shadow-2xl shadow-neutral-900/10">
-              <div className="rounded-xl bg-neutral-50 p-6 text-left">
+            <div className="mt-16 w-full max-w-3xl rounded-2xl border border-stone-200 bg-white p-2 shadow-sm shadow-stone-900/5">
+              <div className="rounded-xl bg-[#efece5] p-6 text-left">
                 <div className="mb-4 flex items-center gap-1.5">
-                  <span className="size-2.5 rounded-full bg-neutral-300" />
-                  <span className="size-2.5 rounded-full bg-neutral-300" />
-                  <span className="size-2.5 rounded-full bg-neutral-300" />
+                  <span className="size-2.5 rounded-full bg-stone-300" />
+                  <span className="size-2.5 rounded-full bg-stone-300" />
+                  <span className="size-2.5 rounded-full bg-stone-300" />
                 </div>
                 <div className="space-y-3 font-mono text-sm">
                   <div className="flex items-center justify-between rounded-lg bg-white px-4 py-3 shadow-sm">
-                    <span className="text-neutral-700">feat/new-hero</span>
-                    <span className="rounded-full bg-emerald-50 px-2.5 py-0.5 text-xs font-medium text-emerald-700">
+                    <span className="text-stone-700">feat/new-hero</span>
+                    <span className="rounded-full bg-stone-100 px-2.5 py-0.5 text-xs font-medium text-stone-700">
                       Checks passed
                     </span>
                   </div>
                   <div className="flex items-center justify-between rounded-lg bg-white px-4 py-3 shadow-sm">
-                    <span className="text-neutral-700">lint · typecheck · build</span>
-                    <span className="text-xs text-neutral-400">42s</span>
+                    <span className="text-stone-700">lint · typecheck · build</span>
+                    <span className="text-xs text-stone-400">42s</span>
                   </div>
-                  <div className="flex items-center justify-between rounded-lg bg-neutral-900 px-4 py-3 text-white shadow-sm">
+                  <div className="flex items-center justify-between rounded-lg bg-stone-800 px-4 py-3 text-stone-50 shadow-sm">
                     <span>Merged into main</span>
-                    <span className="text-xs text-neutral-400">just now</span>
+                    <span className="text-xs text-stone-400">just now</span>
                   </div>
                 </div>
               </div>
@@ -155,7 +151,7 @@ export default function Home() {
         </section>
 
         {/* Logos / trust strip */}
-        <section className="border-y border-neutral-100 bg-neutral-50/60">
+        <section className="border-y border-stone-200/70 bg-[#efece5]/60">
           <div className="mx-auto grid w-full max-w-6xl grid-cols-2 gap-6 px-6 py-10 text-center sm:grid-cols-4 sm:px-10">
             {[
               ["Next.js 16", "App Router"],
@@ -164,8 +160,8 @@ export default function Home() {
               ["GitHub Actions", "CI on every PR"],
             ].map(([title, sub]) => (
               <div key={title}>
-                <p className="text-sm font-semibold text-neutral-800">{title}</p>
-                <p className="mt-1 text-xs text-neutral-500">{sub}</p>
+                <p className="text-sm font-medium text-stone-800">{title}</p>
+                <p className="mt-1 text-xs text-stone-500">{sub}</p>
               </div>
             ))}
           </div>
@@ -174,11 +170,11 @@ export default function Home() {
         {/* Features */}
         <section id="features" className="mx-auto w-full max-w-6xl scroll-mt-20 px-6 py-24 sm:px-10 sm:py-32">
           <div className="mx-auto max-w-2xl text-center">
-            <p className="text-sm font-semibold tracking-wider text-sky-600 uppercase">Features</p>
-            <h2 className="mt-3 text-3xl font-semibold tracking-tight text-balance sm:text-4xl">
+            <p className="text-sm font-medium tracking-wider text-stone-500 uppercase">Features</p>
+            <h2 className="mt-3 text-3xl font-medium tracking-tight text-balance sm:text-4xl">
               Everything you need to test a change
             </h2>
-            <p className="mt-4 text-lg text-neutral-600 text-pretty">
+            <p className="mt-4 text-lg text-stone-600 text-pretty">
               A focused workflow with the essentials and nothing you do not need.
             </p>
           </div>
@@ -186,9 +182,9 @@ export default function Home() {
             {features.map((feature) => (
               <div
                 key={feature.title}
-                className="group rounded-2xl border border-neutral-200 bg-white p-8 transition hover:-translate-y-0.5 hover:border-neutral-300 hover:shadow-xl hover:shadow-neutral-900/5"
+                className="group rounded-2xl border border-stone-200 bg-white p-8 transition hover:-translate-y-0.5 hover:border-stone-300 hover:shadow-sm hover:shadow-stone-900/5"
               >
-                <div className="flex size-11 items-center justify-center rounded-xl bg-neutral-900 text-white">
+                <div className="flex size-11 items-center justify-center rounded-xl bg-stone-800 text-stone-50">
                   <svg
                     viewBox="0 0 24 24"
                     className="size-5"
@@ -202,28 +198,28 @@ export default function Home() {
                     {feature.icon}
                   </svg>
                 </div>
-                <h3 className="mt-6 text-xl font-semibold tracking-tight">{feature.title}</h3>
-                <p className="mt-2 leading-relaxed text-neutral-600">{feature.description}</p>
+                <h3 className="mt-6 text-xl font-medium tracking-tight">{feature.title}</h3>
+                <p className="mt-2 leading-relaxed text-stone-600">{feature.description}</p>
               </div>
             ))}
           </div>
         </section>
 
         {/* How it works */}
-        <section id="how-it-works" className="scroll-mt-20 bg-neutral-50/70 py-24 sm:py-32">
+        <section id="how-it-works" className="scroll-mt-20 bg-[#efece5]/70 py-24 sm:py-32">
           <div className="mx-auto w-full max-w-6xl px-6 sm:px-10">
             <div className="mx-auto max-w-2xl text-center">
-              <p className="text-sm font-semibold tracking-wider text-sky-600 uppercase">How it works</p>
-              <h2 className="mt-3 text-3xl font-semibold tracking-tight text-balance sm:text-4xl">
+              <p className="text-sm font-medium tracking-wider text-stone-500 uppercase">How it works</p>
+              <h2 className="mt-3 text-3xl font-medium tracking-tight text-balance sm:text-4xl">
                 From idea to merged in four steps
               </h2>
             </div>
             <ol className="mt-16 grid gap-10 md:grid-cols-4 md:gap-6">
               {steps.map((step) => (
                 <li key={step.number} className="relative">
-                  <span className="text-4xl font-semibold tracking-tight text-neutral-200">{step.number}</span>
-                  <h3 className="mt-4 text-lg font-semibold tracking-tight">{step.title}</h3>
-                  <p className="mt-2 leading-relaxed text-neutral-600">{step.description}</p>
+                  <span className="text-4xl font-medium tracking-tight text-stone-200">{step.number}</span>
+                  <h3 className="mt-4 text-lg font-medium tracking-tight">{step.title}</h3>
+                  <p className="mt-2 leading-relaxed text-stone-600">{step.description}</p>
                 </li>
               ))}
             </ol>
@@ -232,26 +228,26 @@ export default function Home() {
 
         {/* Quote */}
         <section className="mx-auto w-full max-w-4xl px-6 py-24 text-center sm:px-10 sm:py-32">
-          <svg viewBox="0 0 24 24" className="mx-auto size-8 text-neutral-300" fill="currentColor" aria-hidden>
+          <svg viewBox="0 0 24 24" className="mx-auto size-8 text-stone-300" fill="currentColor" aria-hidden>
             <path d="M9.5 6C6 7 4 9.5 4 13v5h6v-6H7c0-2 1-3.5 3-4.2L9.5 6Zm10 0c-3.5 1-5.5 3.5-5.5 7v5h6v-6h-3c0-2 1-3.5 3-4.2L19.5 6Z" />
           </svg>
           <blockquote className="mt-6 text-2xl leading-snug font-medium tracking-tight text-balance sm:text-3xl">
             A place to break things on purpose, learn from every pull request, and merge with
             the confidence that the checks have your back.
           </blockquote>
-          <p className="mt-6 text-sm text-neutral-500">The Lithio team</p>
+          <p className="mt-6 text-sm text-stone-500">The Lithio team</p>
         </section>
 
         {/* FAQ */}
-        <section id="faq" className="scroll-mt-20 border-t border-neutral-100 bg-neutral-50/70 py-24 sm:py-32">
+        <section id="faq" className="scroll-mt-20 border-t border-stone-200/70 bg-[#efece5]/70 py-24 sm:py-32">
           <div className="mx-auto w-full max-w-3xl px-6 sm:px-10">
             <div className="text-center">
-              <p className="text-sm font-semibold tracking-wider text-sky-600 uppercase">FAQ</p>
-              <h2 className="mt-3 text-3xl font-semibold tracking-tight text-balance sm:text-4xl">
+              <p className="text-sm font-medium tracking-wider text-stone-500 uppercase">FAQ</p>
+              <h2 className="mt-3 text-3xl font-medium tracking-tight text-balance sm:text-4xl">
                 Questions, answered
               </h2>
             </div>
-            <div className="mt-12 divide-y divide-neutral-200 rounded-2xl border border-neutral-200 bg-white">
+            <div className="mt-12 divide-y divide-stone-200 rounded-2xl border border-stone-200 bg-white">
               {[
                 {
                   q: "Do I need any setup?",
@@ -269,9 +265,9 @@ export default function Home() {
                 <details key={item.q} className="group p-6">
                   <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-medium">
                     {item.q}
-                    <span className="text-neutral-400 transition group-open:rotate-45 text-xl leading-none">+</span>
+                    <span className="text-stone-400 transition group-open:rotate-45 text-xl leading-none">+</span>
                   </summary>
-                  <p className="mt-4 leading-relaxed text-neutral-600">{item.a}</p>
+                  <p className="mt-4 leading-relaxed text-stone-600">{item.a}</p>
                 </details>
               ))}
             </div>
@@ -280,27 +276,27 @@ export default function Home() {
 
         {/* Final CTA */}
         <section className="mx-auto w-full max-w-6xl px-6 py-24 sm:px-10 sm:py-32">
-          <div className="relative overflow-hidden rounded-3xl bg-neutral-900 px-8 py-16 text-center text-white sm:px-16">
+          <div className="relative overflow-hidden rounded-[2rem] bg-stone-800 px-8 py-16 text-center text-stone-50 sm:px-16">
             <div
               aria-hidden
-              className="pointer-events-none absolute -top-24 left-1/2 size-80 -translate-x-1/2 rounded-full bg-sky-500/20 blur-3xl"
+              className="pointer-events-none absolute -top-24 left-1/2 size-80 -translate-x-1/2 rounded-full bg-stone-300/30 blur-3xl"
             />
-            <h2 className="relative text-3xl font-semibold tracking-tight text-balance sm:text-5xl">
+            <h2 className="relative text-3xl font-medium tracking-tight text-balance sm:text-5xl">
               Ready to try your first change?
             </h2>
-            <p className="relative mx-auto mt-4 max-w-xl text-neutral-300 text-pretty">
+            <p className="relative mx-auto mt-4 max-w-xl text-stone-300 text-pretty">
               Create a branch, open a pull request, and merge once the checks are green.
             </p>
             <div className="relative mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <a
                 href="#top"
-                className="rounded-full bg-white px-6 py-3 text-sm font-medium text-neutral-900 transition hover:bg-neutral-100"
+                className="rounded-full bg-white px-6 py-3 text-sm font-medium text-stone-800 transition hover:bg-stone-100"
               >
                 Back to top
               </a>
               <a
                 href="#how-it-works"
-                className="rounded-full border border-white/20 px-6 py-3 text-sm font-medium text-white transition hover:bg-white/10"
+                className="rounded-full border border-white/20 px-6 py-3 text-sm font-medium text-stone-50 transition hover:bg-white/10"
               >
                 Read the steps
               </a>
@@ -309,13 +305,13 @@ export default function Home() {
         </section>
       </main>
 
-      <footer className="border-t border-neutral-100">
-        <div className="mx-auto flex w-full max-w-6xl flex-col items-center justify-between gap-4 px-6 py-8 text-sm text-neutral-500 sm:flex-row sm:px-10">
+      <footer className="border-t border-stone-200/70">
+        <div className="mx-auto flex w-full max-w-6xl flex-col items-center justify-between gap-4 px-6 py-8 text-sm text-stone-500 sm:flex-row sm:px-10">
           <p>© {new Date().getFullYear()} Lithio. A disposable playground.</p>
           <div className="flex gap-6">
-            <a href="#features" className="transition hover:text-neutral-900">Features</a>
-            <a href="#how-it-works" className="transition hover:text-neutral-900">How it works</a>
-            <a href="#faq" className="transition hover:text-neutral-900">FAQ</a>
+            <a href="#features" className="transition hover:text-stone-800">Features</a>
+            <a href="#how-it-works" className="transition hover:text-stone-800">How it works</a>
+            <a href="#faq" className="transition hover:text-stone-800">FAQ</a>
           </div>
         </div>
       </footer>
