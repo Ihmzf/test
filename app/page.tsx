@@ -1,6 +1,3 @@
-// Intentional lint error to verify CI failure notifications.
-const intentionalLintError: any = "unused";
-
 const features = [
   {
     title: "Try changes safely",
