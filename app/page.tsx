@@ -56,6 +56,12 @@ const steps = [
   },
 ];
 
+const showcase = [
+  { caption: "Placeholder caption one" },
+  { caption: "Placeholder caption two" },
+  { caption: "Placeholder caption three" },
+];
+
 export default function Home() {
   return (
     <div className="flex min-h-screen flex-col bg-white text-neutral-900">
@@ -305,6 +311,23 @@ export default function Home() {
                 Read the steps
               </a>
             </div>
+          </div>
+        </section>
+        {/* Showcase */}
+        <section className="mx-auto w-full max-w-6xl px-6 pb-24 sm:px-10 sm:pb-32">
+          <div className="mx-auto max-w-2xl text-center">
+            <p className="text-sm font-semibold tracking-wider text-sky-600 uppercase">Showcase</p>
+            <h2 className="mt-3 text-3xl font-semibold tracking-tight text-balance sm:text-4xl">
+              Section title
+            </h2>
+          </div>
+          <div className="mt-16 grid gap-6 md:grid-cols-3">
+            {showcase.map((item) => (
+              <figure key={item.caption} className="flex flex-col">
+                <div className="aspect-square w-full rounded-2xl bg-neutral-200/70" aria-hidden />
+                <figcaption className="mt-4 text-center text-sm text-neutral-500">{item.caption}</figcaption>
+              </figure>
+            ))}
           </div>
         </section>
       </main>
