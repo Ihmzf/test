@@ -1,3 +1,6 @@
+// Intentional lint error to verify CI catches failures.
+const unusedLintCheck: any = "this variable is never used";
+
 const features = [
   {
     title: "Try changes safely",
